@@ -1,0 +1,10 @@
+{
+  "description": "Touchscreen interface for PADORA, a menstrual care vending machine serving female university students. Enables quick, private purchasing of sanitary products, pain relief, and hygiene items with QR or cash payment options.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
